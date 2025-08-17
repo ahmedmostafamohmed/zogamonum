@@ -1,0 +1,105 @@
+/* :host {
+    display: block;
+    min-height: 100vh;
+    color: white !important;
+    background: rgb(62, 150, 172) !important;
+    background: linear-gradient(90deg, rgba(62, 150, 172, 1) 0%, rgb(19, 56, 54) 35%, rgb(3, 12, 14) 100%) !important;
+} */
+.titleSection {
+    width: 100%;
+    height: 50vh;
+    background-image: url("../../assets/images/kitchenBG.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.layer {
+    position: absolute;
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.334);
+}
+
+.layer span {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.book-container {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    padding-top: 20px;
+    /* عشان ما يدخلش في الـ navbar */
+    z-index: 0;
+}
+
+#flipbook {
+    margin: auto;
+}
+
+.page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+}
+
+.page-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* يحافظ على نسبة الصورة */
+}
+
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    /* مسافة بين العناصر */
+}
+
+.mainBGColor2 {
+    background-color: #222;
+    /* أو اللون اللي تحبه */
+    color: #fff;
+    padding: 8px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mainBGColor2:hover {
+    background-color: #444;
+}
+
+
+.c-img {
+    height: 100px;
+    width: 100%;
+}
+
+/* ----------------------- bg card home Style --------------------- */
+.bgCard {
+    background-image: url(../../assets/images/wave2.svg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+
+.card img,
+.card i {
+    transition: all 1s;
+}
+
+.card:hover img,
+.card:hover i {
+    scale: 1.5;
+}

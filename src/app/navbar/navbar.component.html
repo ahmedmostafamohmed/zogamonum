@@ -1,0 +1,177 @@
+<header id="Home">
+    <div *ngIf="isHomePage" class="head-bg position-relative">
+        <div class="layer position-absolute w-100 h-100 bg-layer  position-relative">
+
+
+            <nav class="navbar navbar-expand-lg bg-opacity-75 bg-nav-color">
+                <div class="container-fluid">
+                    <img src="../../assets/images/logo2.png" alt=""
+                        class="logo wow animate__animated animate__backInUp">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                        <ul class="navbar-nav m-auto">
+
+                            <li class="nav-item wow animate__animated wow animate__animated animate__flash">
+                                <a class="nav-link nav-item-a mx-2" routerLinkActive="activeLink"
+                                    routerLink="contactUs">تواصل بنا</a>
+                            </li>
+
+                            <li class="nav-item wow animate__animated wow animate__animated animate__flash">
+                                <a class="nav-link nav-item-a mx-2" routerLinkActive="activeLink" routerLink="aboutUs">
+                                    اعرفنا اكثر
+                                </a>
+                            </li>
+
+                            <li class="nav-item dropdown wow animate__animated animate__flash">
+                                <a class="nav-link nav-item-a dropdown-toggle mx-2" routerLinkActive="activeLink"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    الزجاج
+                                </a>
+                                <ul class="dropdown-menu custom-dropdown shadow">
+                                    <li><a class="dropdown-item" routerLinkActive="activeLink"
+                                            routerLink="Mirrors">مرايات</a></li>
+    
+                                    <li><a class="dropdown-item" routerLinkActive="activeLink"
+                                            routerLink="Showerunits">وحدات شاور
+                                        </a>
+                                    </li>
+                                    
+                                    <li><a class="dropdown-item" routerLinkActive="activeLink"
+                                            routerLink="Securitglass">زجاج سيكوريت
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item dropdown wow animate__animated animate__flash">
+                                <a class="nav-link nav-item-a dropdown-toggle mx-2" routerLinkActive="activeLink"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    الألوميتال
+                                </a>
+                                <ul class="dropdown-menu custom-dropdown shadow">
+                                    <li><a class="dropdown-item" routerLinkActive="activeLink"
+                                            routerLink="Kitchens">المطابخ</a>
+                                    </li>
+                                    <li><a class="dropdown-item" routerLinkActive="activeLink"
+                                            routerLink="Windows">الشبابيك
+                                        </a>
+                                    </li>
+                                    <li><a class="dropdown-item" routerLinkActive="activeLink" routerLink="Doors">أبواب
+                                            ألوميتال
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item wow animate__animated animate__flash">
+                                <a class="nav-link nav-item-a mx-2" aria-current="page" routerLinkActive="activeLink"
+                                    routerLink="home">الصفحة الرئيسية</a>
+                            </li>
+
+
+
+
+                        </ul>
+                    </div>
+                    <!-- <button (click)="openContactUs()" class="btn btnContactUs px-4">Contact Us</button> -->
+
+
+                </div>
+
+
+            </nav>
+            <div class="position-absolute top-50 start-50 translate-middle animation-text1">
+                <h1 class="textZogamonum"></h1>
+            </div>
+
+
+            <div *ngIf="isHomePage"
+                class="position-absolute top-50 start-50 w-100 translate-middle text-center text-white">
+                <div class="animation-text1">
+                    <!-- <h1 class="name-head">WSS</h1> -->
+
+                    <div>
+                        <h2></h2>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<div *ngIf="!isHomePage" class="container">
+    <nav class="navbar navbar-expand-lg bg-opacity-75 bg-nav-color">
+        <div class="container-fluid">
+            <img src="../../assets/images/logo2.png" alt="" class="logo wow animate__animated animate__backInUp">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav m-auto">
+
+                    <li class="nav-item wow animate__animated wow animate__animated animate__flash">
+                        <a class="nav-link nav-item-a mx-2" routerLinkActive="activeLink" routerLink="contactUs">تواصل
+                            بنا</a>
+                    </li>
+
+                    <li class="nav-item wow animate__animated wow animate__animated animate__flash">
+                        <a class="nav-link nav-item-a mx-2" routerLinkActive="activeLink" routerLink="aboutUs">
+                            اعرفنا اكثر
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown wow animate__animated animate__flash">
+                        <a class="nav-link nav-item-a dropdown-toggle mx-2" routerLinkActive="activeLink"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            الزجاج
+                        </a>
+                        <ul class="dropdown-menu custom-dropdown shadow">
+                            <li><a class="dropdown-item" routerLinkActive="activeLink" routerLink="Mirrors">مرايات</a>
+                            </li>
+
+                            <li><a class="dropdown-item" routerLinkActive="activeLink" routerLink="Showerunits">وحدات
+                                    شاور
+                                </a>
+                            </li>
+                            <li><a class="dropdown-item" routerLinkActive="activeLink" routerLink="Securitglass">زجاج
+                                    سيكوريت
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown wow animate__animated animate__flash">
+                        <a class="nav-link nav-item-a dropdown-toggle mx-2" routerLinkActive="activeLink" 
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            الألوميتال
+                        </a>
+                        <ul class="dropdown-menu custom-dropdown shadow">
+                            <li><a class="dropdown-item" routerLinkActive="activeLink" routerLink="Kitchens">المطابخ</a>
+                            </li>
+                            <li><a class="dropdown-item" routerLinkActive="activeLink" routerLink="Windows">الشبابيك
+                                </a>
+                            </li>
+                            <li><a class="dropdown-item" routerLinkActive="activeLink" routerLink="Doors">أبواب ألوميتال
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item wow animate__animated animate__flash">
+                        <a class="nav-link nav-item-a mx-2" aria-current="page" routerLinkActive="activeLink"
+                            routerLink="home">الصفحة الرئيسية</a>
+                    </li>
+
+                </ul>
+            </div>
+            <!-- <button (click)="openContactUs()" class="btn btnContactUs px-4">Contact Us</button> -->
+        </div>
+    </nav>
+</div>

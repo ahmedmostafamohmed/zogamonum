@@ -1,0 +1,103 @@
+<section class="titleSection">
+  <div class="title">
+    <div class="layer text-center">
+      <h1 class="">المرايات</h1>
+      <div>
+        <p>مرايا عصرية بموديلات متنوعة</p>
+        <p>متعددة الاستخدامات لتناسب كل الأذواق والمساحات، من المنازل الراقية إلى المحلات والمكاتب الحديثة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="container mt-5 mb-5">
+  <!-------------------- Title cards Section ----------->
+  <div class="fw-bold mt-5 mb-4 text-center">
+    <h3 class="mainColor">مرايات زجامونيوم</h3>
+    <p class="fw-bold text-muted mt-3">حيث يلتقي التصميم العصري بمتانة لا مثيل لها</p>
+    <p class="text-muted mb-5 lh-lg">تُعيد مرايا زجامونيوم تعريف الجمال والعملية، فهي مصنوعة بعناية فائقة باستخدام خامات
+      عالية الجودة، لتدوم طويلًا وتتحمل الاستخدام اليومي المكثف.
+
+      <br>
+      صُممت لتوفير رؤية واضحة وإضاءة مثالية، مع لمسات تصميمية أنيقة تُضفي على أي مكان مظهرًا عصريًا راقيًا.
+
+
+      <br>
+      اختر من بين تشكيلتنا الواسعة التي تشمل المرايا التقليدية، المرايا المزخرفة، والمرايا المزودة بإضاءة LED، بأشكال
+      وأحجام تناسب ذوقك واحتياجاتك.
+
+      <br>
+      نوفر خدمة توصيل سريعة في جميع أنحاء مصر، مع ضمان الجودة والرضا، واستشارات تصميمية تساعدك على تنفيذ مشروعك بالشكل
+      الأمثل.
+
+    </p>
+  </div>
+
+</section>
+<!----------------- cards Section --------------------->
+<h3 class="mainColor text-center mt-5 mb-4">المرايا غير المضاءة</h3>
+<div class="container-fluid row row-cols-1 row-cols-md-5 g-4 mb-5">
+  <div class="col" *ngFor="let img of images">
+    <div class="MirriorCard h-100 shadow-sm">
+      <img [src]="img" alt="صورة مطبخ"
+        class="card-img-top img-fluid border border-secondary border-3 border-bottom-0" />
+      <div class="card-body">
+        <h5 class="card-title text-center mainBGColor">مرايا غير مضاءة</h5>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!----------------- cards Section2 المراياالمضاءة--------------------->
+<h3 class="mainColor text-center mt-5 mb-4">المرايا المضاءة</h3>
+<div class="container-fluid row row-cols-1 row-cols-md-5 g-4">
+  <div class="col" *ngFor="let img of imagesLight">
+    <div class="MirriorCard h-100 shadow-sm">
+      <img [src]="img" alt="صورة مطبخ" class="card-img-top img-fluid border border-dark border-3 border-bottom-0" />
+      <div class="card-body">
+        <h5 class="card-title text-center mainBGColor">مرايا مضاءة</h5>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!----------------- cards مرايا ذات إضاءة خلفية --------------------->
+<h3 class="mainColor text-center mt-5 mb-4">مرايا ذات إضاءة خلفية</h3>
+<div class="container-fluid row row-cols-1 row-cols-md-5 g-4">
+  <div class="col" *ngFor="let img of imagesBacklit">
+    <div class="MirriorCard h-100 shadow-sm">
+      <img [src]="img" alt="صورة مطبخ"
+        class="card-img-top img-fluid border border-secondary border-3 border-bottom-0" />
+      <div class="card-body">
+        <h5 class="card-title text-center mainBGColor2">مرايا ذات إذاءة خلفية </h5>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!----------------- footer ---------------------->
+<app-footer></app-footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <div class="book-container pb-3">
+    <div id="flipbook" class="text-muted ">
+      <div class="page" *ngFor="let img of images">
+        <img [src]="img" alt="صفحة ألبوم" class="page-image mainBGColor2">
+      </div>
+    </div>
+  </div> -->

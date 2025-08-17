@@ -1,0 +1,51 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+    font-family: "Lalezar", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.backgroundPage {
+    background-color: #f7f7f7;
+}
+
+.mainColor {
+    color: #6c5512 !important;
+    /* background: -webkit-linear-gradient(#298399, #373737); */
+    background: -webkit-linear-gradient(#6c5512, goldenrod);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.mainBGColor {
+    color: white !important;
+    background: #EDDD53;
+    background: linear-gradient(90deg, rgb(22, 21, 8) 0%, rgb(201, 185, 66) 23%, rgb(18, 16, 2) 95%);
+}
+
+.mainBGColor2 {
+    color: white !important;
+    background: #EDDD53;
+    background: linear-gradient(90deg, rgb(127, 118, 39) 0%, rgba(209, 195, 90, 1) 23%, rgba(28, 3, 3, 1) 95%);
+}
+
+.bg-mov {
+    background-color: rgb(212, 5, 178) !important;
+}
+
+.bg-genzary {
+    background-color: rgb(10, 118, 145) !important;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+
+.bg-mov{
+    background-color: rgb(212, 5, 178) !important;
+}
+
+.bg-genzary{
+    background-color: rgb(10, 118, 145) !important;
+}

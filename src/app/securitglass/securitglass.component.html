@@ -1,0 +1,60 @@
+<section class="titleSection">
+    <div class="title">
+        <div class="layer text-center">
+            <h1 class="">زجاج سيكوريت</h1>
+            <div>
+                <p>زجاج عصري بموديلات متنوعة</p>
+                <p>متعددة الاستخدامات لتناسب كل الأذواق والمساحات، من المنازل الراقية إلى المحلات والمكاتب الحديثة.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!------------------------------ عرض الالوميتال والاسعار ----------------------->
+<section class="container mt-5 mb-5">
+    <!-------------------- Title cards Section ----------->
+    <div class="fw-bold mt-5 mb-4 text-center">
+        <h3 class="mainColor">زجاج سيكوريت زجامونيوم</h3>
+        <p class="fw-bold text-muted mt-3">حيث يلتقي التصميم العصري بمتانة لا مثيل لها</p>
+        <p class="text-muted mb-5 lh-lg">
+            تُعيد أبواب وزجاج السيكوريت تعريف الجمال والعملية، فهي مصنوعة من زجاج سيكوريت عالي الجودة يتميز بالقوة
+            والمتانة، ليقاوم الصدمات والعوامل الجوية ويوفر أمانًا طويل الأمد.
+            <br>
+            صُمم الزجاج بعناية ليمنحك سهولة في الاستخدام، مع لمسات تصميمية أنيقة تضيف لمسة عصرية راقية لمنزلك أو مكتبك.
+
+            <br>
+            اختر من بين تصاميمنا المتنوعة للسيكوريت، سواء كانت أبوابًا زجاجية، فواصل داخلية، أو واجهات أنيقة، مع إمكانية
+            اختيار اللون والتشطيب الذي يناسب ذوقك.
+
+            <br>
+            نوفّر خدمة توصيل وتركيب سريعة في جميع أنحاء مصر، مع ضمان الجودة والرضا، بالإضافة إلى استشارات تصميمية تساعدك
+            على تنفيذ مشروعك بالشكل الأمثل.
+        </p>
+    </div>
+    <!----------------- cards Section --------------------->
+    <div class=" row row-cols-1 row-cols-md-3 g-5">
+
+        <div class="col" style="height: 500px;" *ngFor="let album of albums; let i = index">
+            <div class="border border-light border-3 h-100 shadow-lg bgCard overflow-hidden position-relative rounded-4">
+
+                <div class="image-card">
+                    <div class="image-container">
+                        <img [src]="album.thumb" (click)="openImage(i)" alt="صورة {{i+1}}" style="height: 500px;">
+
+                        <!-- أيقونة التكبير -->
+                        <div class="overlay" (click)="openImage(i)">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+</section>
+
+<!----------------- footer ---------------------->
+<app-footer></app-footer>

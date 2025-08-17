@@ -1,0 +1,196 @@
+<section class="titleSection">
+    <div class="title">
+        <div class="layer text-center">
+            <h1 class="">كابينة شاور</h1>
+            <div>
+                <p>زجامونيوم هو متجرك الوحيد الذي يوفر لك أبواب الاستحمام الكاملة، حيث يوفر أبوابًا
+                    متأرجحة بدون إطار، وزجاجًا، وأدوات، ومقابض سحب للحمامات التجارية والسكنية الأنيقة.</p>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--------------------------- Title cards Section ------------------------->
+<section class="container mt-5 mb-5">
+    <div class="fw-bold mt-5 mb-4 text-center">
+        <h3 class="mainColor">كابينة شاور</h3>
+        <p class="fw-bold text-muted mt-3">حيث يلتقي التصميم العصري بمتانة لا مثيل لها</p>
+        <p class="text-muted mb-5 lh-lg">
+            هل تبحث عن شاور روم متكاملة ولكنك لا تعرف أين تجدها؟ زجامونيوم هي وجهتك الأمثل. نوفر لك كل ما تحتاجه لأنظمة
+            شاور متكاملة. بصفتنا موردًا واحدًا، نقدم تشكيلة واسعة من أنماط أبواب الشاور ، وأنواع الزجاج، ومقابض السحب،
+            والأدوات المعدنية. تتميز وحدات الدش لدينا بأبوابها المتأرجحة الجذابة بدون إطار، مما يضفي لمسة من الأناقة على
+            الحمامات التجارية والسكنية.
+        </p>
+    </div>
+
+</section>
+
+<!--------------------------- carousel images ------------------------->
+<section class="container-fluid">
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="3"
+                aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="4"
+                aria-label="Slide 5"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="5"
+                aria-label="Slide 6"></button>
+        </div>
+
+        <!-- Slides -->
+        <div class="carousel-inner">
+            <div class="carousel-item" *ngFor="let img of imagess; let i = index" [class.active]="i === 0"
+                [attr.data-bs-interval]="2000">
+                <img [src]="img" class="d-block w-100" alt="...">
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<!--------------------------- Collapse المزايا ------------------------->
+<section class="container mt-5 mb-5">
+
+    <div class="accordion" id="accordionPanelsStayOpenExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-headingOne">
+                <button class="accordion-button fs-3 bg-light mainColor " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
+                    aria-controls="panelsStayOpen-collapseOne">
+                    المزايا
+                </button>
+            </h2>
+            <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show "
+                aria-labelledby="panelsStayOpen-headingOne">
+                <div class="accordion-body">
+                    <ul class="lh-lg ulRight fs-5">
+                        <li>أنظمة شاور متكاملة: توفر زجامونيوم كل ما يلزم لكابينة دش متكاملة، بما في ذلك الزجاج،
+                            والأدوات، والمقابض.</li>
+                        <li>سهولة التركيب: تُشحن الوحدات الجاهزة جاهزة للتركيب مع دعامات، ورؤوس، ومفصلات مُجهزة مسبقًا.
+                        </li>
+                        <li>خيارات التخصيص: تشكيلة واسعة من أنواع الزجاج، والمقابض، والمقابض، والأدوات لتناسب جميع
+                            الأذواق.</li>
+                        <li>مواد عالية الجودة: مصنوعة من النحاس الصلب أو أنابيب النحاس، مما يضمن المتانة والأناقة.</li>
+                        <li>تكوينات متعددة: متوفرة بزوايا مستقيمة، أو 90 درجة، أو 135 درجة، أو 180 درجة، أو بزوايا مخصصة
+                            لأي مساحة.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!----------------- Glass Types Section --------------------->
+<section>
+    <h3 class="mainColor text-center mt-5 mb-4">أنواع الزجاج</h3>
+    <div class="container-fluid row row-cols-1 row-cols-md-6 g-4 border shadow-lg mt-5 mb-5 rounded-5">
+        <div class="col" *ngFor="let img of imagesGlassesType">
+            <div class="MirriorCard h-100 shadow-sm">
+                <img [src]="img" alt="صورة انواع الزجاج" class="card-img-top img-fluid" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<!----------------- نظرة عامة --------------------->
+<section class="container mt-5 pt-5">
+    <h3 class="mainColor text-center mt-5 mb-4">نظرة عامة</h3>
+    <div class="card mb-3 shadow-lg rounded-5">
+        <div class="row g-0">
+            <div class="col-md-4">
+                <img src="../../assets/images/Shower/s19.jpg" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body text-end lh-lg">
+                    <!-- <h5 class="card-title">Card title</h5> -->
+                    <p class="card-text text-muted">تقدم زجامونيوم طلاء دايموند سيلز لزجاج الدش. يحافظ هذا الطلاء الواقي
+                        على
+                        جمال حمامك ودشك ويسهل صيانته. ماذا تريد أكثر من ذلك؟ يُحسّن دايموند سيلز مظهر الزجاج الجديد
+                        الشفاف والمشرق واللامع. يقاوم البقع وتغير اللون الناتج عن الترسبات الكلسية وبقع الماء العسر.
+                        صيانته سهلة، حيث يُغسل بسهولة باستخدام ممسحة. دايموند سيلز ليس منتجًا ذاتي التنظيف، ولكنه يحمي
+                        السطح من المواد الكيميائية القاسية والمعادن التي تُتلف الزجاج.</p>
+
+                    <div class="text-end"> <span class="card-text"> يحافظ على مظهر ألواح زجاج الدش جديدًا </span> <i
+                            class="fa-solid fa-check text-success fw-bold ms-1"></i> </div>
+                    <div class="text-end"> <span class="card-text"> يُغلق سطح الزجاج لمنع البقع وبصمات الأصابع وغيرها
+                        </span> <i class="fa-solid fa-check text-success fw-bold ms-1"></i> </div>
+                    <div class="text-end"> <span class="card-text"> صيانة سهلة </span> <i
+                            class="fa-solid fa-check text-success fw-bold ms-1"></i> </div>
+                    <div class="text-end"> <span class="card-text"> يبقى نظيفًا لفترة أطول </span> <i
+                            class="fa-solid fa-check text-success fw-bold ms-1"></i> </div>
+                    <div class="text-end"> <span class="card-text"> يحمي من المواد الكيميائية القاسية </span> <i
+                            class="fa-solid fa-check text-success fw-bold ms-1"></i> </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!--------------------------- carousel images 2 ------------------------->
+<section class="container-fluid pt-5 mb-5">
+    <div id="carouselExampleInterval1" class="carousel slide mt-5 pt-5" data-bs-ride="carousel">
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleInterval1" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval1" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval1" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval1" data-bs-slide-to="3"
+                aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval1" data-bs-slide-to="4"
+                aria-label="Slide 5"></button>
+            <button type="button" data-bs-target="#carouselExampleInterval1" data-bs-slide-to="5"
+                aria-label="Slide 6"></button>
+        </div>
+
+        <!-- Slides -->
+        <div class="carousel-inner">
+            <div class="carousel-item" *ngFor="let img of images2; let i = index" [class.active]="i === 0"
+                [attr.data-bs-interval]="2000">
+                <img [src]="img" class="d-block w-100" alt="...">
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval1"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval1"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+
+<!----------------- footer ---------------------->
+<app-footer></app-footer>

@@ -1,0 +1,74 @@
+<section class="titleSection">
+    <div class="title">
+        <div class="layer text-center">
+            <h1 class="">الشبابيك</h1>
+            <div>
+                <p>شبابيك من الألومنيوم أو الفولاذ المقاوم للصدأ</p>
+                <p>متعددة الاستخدامات لتناسب كل الأذواق والموديلات العصرية</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!------------------------------ عرض الالوميتال والاسعار ----------------------->
+<section class="container mt-5 mb-5">
+    <!-------------------- Title cards Section ----------->
+    <div class="fw-bold mt-5 mb-4 text-center">
+        <h3 class="mainColor">شبابيك زجامونيوم</h3>
+        <p class="fw-bold text-muted mt-3">حيث يلتقي التصميم العصري بمتانة لا مثيل لها</p>
+        <p class="text-muted mb-5 lh-lg">
+            تُعيد شبابيك زجامونيوم تعريف الجمال والعملية، فهي مصنوعة بعناية فائقة من الألومنيوم عالي الجودة والفولاذ
+            المقاوم للصدأ لتدوم طويلًا وتتحمل العوامل الجوية.
+            <br>صُممت لتوفير عزل ممتاز وسهولة في الفتح والإغلاق، مع لمسات
+            تصميمية أنيقة تُضفي على منزلك أو مكتبك مظهرًا عصريًا راقيًا.
+            <br>اختر نوع الزجاج الذي تحتاجه وتعرّف على منتجاتنا بالتفصيل.
+            <br>نقدم خدمة توصيل سريعة في جميع أنحاء مصر وضمان الجودة والرضا، واستشارات شخصية.
+            لتتمكن من تصميم مشروعك بالشكل الأمثل.
+        </p>
+    </div>
+    <!----------------- cards Section --------------------->
+    <div class=" row row-cols-1 row-cols-md-3 g-4">
+
+        <div class="col" style="height: 600px;"  *ngFor="let album of albums; let i = index" >
+            <div class="card h-100 shadow-lg bgCard overflow-hidden rounded-5 position-relative">
+
+                <div class="image-card">
+                    <div class="image-container">
+                        <img [src]="album.thumb" (click)="openImage(i)" alt="صورة {{i+1}}" style="height: 600px;">
+
+                        <!-- أيقونة التكبير -->
+                        <div class="overlay" (click)="openImage(i)">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+</section>
+
+<!-- <div class="col" style="height: 600px;">
+            <div class="card h-100 shadow-lg bgCard overflow-hidden rounded-5 position-relative">
+
+                <div class="text-center">
+                    <img src="../../assets/images/windows/w2.jpg" class="card-img-top" alt="..." style="height: 600px;">
+                </div>
+
+                <div class="imglayer position-absolute text-white">
+                    <a href="#" class="text-white text-decoration-none">
+                        <i class="fa-regular fa-eye fs-2"></i>
+                    </a>
+                </div>
+
+                <div class="position-absolute top-0 start-0  px-4 py-2 fs-5 bgTicket rounded-4 text-white">شبابيك
+                </div>
+            </div>
+        </div> -->
+
+<!----------------- footer ---------------------->
+<app-footer></app-footer>

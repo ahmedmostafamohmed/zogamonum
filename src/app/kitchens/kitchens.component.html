@@ -1,0 +1,174 @@
+<section class="titleSection">
+  <div class="title">
+    <div class="layer text-center">
+      <h1 class="">المطابخ</h1>
+      <div>
+        <span>مطابخ من الألومنيوم أو الفولاذ المقاوم للصدأ متعددة الاستخدامات للمطبخ العصري</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!---------------------------------- الكتالوج --------------------------------->
+<div class="position-relative AllPage mainBGColor pb-5">
+  <div class="container text-center pt-4">
+    <h2>مطابخ زجامونيوم</h2>
+    <h4 class="my-3">حيث يلتقي التصميم العصري بمتانة لا مثيل لها</h4>
+    <P>تُعيد مطابخ زجامونيوم تعريف المرونة والتصميم، فهي مصنوعة بعناية فائقة من الفولاذ المقاوم للصدأ والألومنيوم عالي
+      الجودة لتدوم طويلًا. صُممت هذه المطابخ لقوة استثنائية، كما يوفر تصميمها الأنيق سهولة الوصول الكامل، مما يُعزز
+      كفاءة التخزين مع لمسة جمالية عصرية سلسة.</P>
+  </div>
+  <div class="book-container pb-3">
+    <div id="flipbook" class="text-muted ">
+      <div class="page" *ngFor="let img of images">
+        <img [src]="img" alt="صفحة ألبوم" class="page-image mainBGColor2">
+      </div>
+    </div>
+  </div>
+
+  <!-- الأزرار -->
+  <div class="controls text-white">
+    <button class="mainBGColor2 shadow-lg border-0 rounded me-2" (click)="prevPage()">
+      <i class="fa-solid fa-arrow-left"></i> الصورة السابقة
+    </button>
+    <span class="me-2">{{ currentPage }} / {{ totalPages }}</span>
+    <button class="mainBGColor2 shadow-lg border-0 rounded" (click)="nextPage()">
+      الصورة التالية <i class="fa-solid fa-arrow-right"></i>
+    </button>
+  </div>
+</div>
+
+
+<!------------------------------ عرض الالوميتال والاسعار ----------------------->
+<section class="container mt-5 mb-5">
+  <!-------------------- Title cards Section ----------->
+  <div class="fw-bold mt-5 mb-4 text-center">
+    <h3 class="mainColor">أنواع الألوميتال</h3>
+    <p class="text-muted mt-3 mb-5">
+      تتنوع أنواع الألوميتال في مصر، ولكل نوع سعره الخاص بناءً على عدة عوامل مثل نوع القطاع والزجاج المستخدم وسمك القطاع
+      وجودة التصنيع. تشمل الأنواع الشائعة: ألوميتال تانجو، ألوميتال جامبو، وألوميتال PS، بالإضافة إلى أنواع أخرى مثل
+      فولكانو وفالفيه اليونانية.
+    </p>
+  </div>
+  <!----------------- cards Section --------------------->
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+
+    <div class="col ">
+      <div class="card h-100 shadow bgCard  overflow-hidden">
+
+        <div class="text-center p-2 ">
+          <img src="../../assets/images/kitchens/valve.png" class="card-img-top w-50 " style="height: 150px;" alt="...">
+        </div>
+
+        <div class="card-body itemsCard text-center">
+          <div class="text-muted">ألوميتال فالفيه اليونانية</div>
+          <div class="fw-bold card-img-bottom">جنيه‎2,500.‎00</div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col ">
+      <div class="card h-100 shadow bgCard  overflow-hidden">
+
+        <div class="text-center p-2 ">
+          <img src="../../assets/images/kitchens/volcano.png" class="card-img-top w-50 " style="height: 150px;"
+            alt="...">
+        </div>
+        <div class="card-body itemsCard text-center">
+
+          <div class="text-muted">ألوميتال فولكانو</div>
+          <div class="fw-bold">جنيه‎2,200.‎00</div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col ">
+      <div class="card h-100 shadow bgCard  overflow-hidden">
+
+        <div class="text-center p-2 ">
+          <img src="../../assets/images/kitchens/PS.png" class="card-img-top w-50 " style="height: 150px;" alt="...">
+        </div>
+        <div class="card-body itemsCard text-center">
+
+          <div class="text-muted">الألوميتال PS</div>
+          <div class="fw-bold">جنيه‎1,500.‎00</div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col ">
+      <div class="card h-100 shadow bgCard  overflow-hidden">
+
+        <div class="text-center p-2 ">
+          <img src="../../assets/images/kitchens/jambo.png" class="card-img-top w-50 " style="height: 150px;" alt="...">
+        </div>
+        <div class="card-body itemsCard text-center">
+
+          <div class="text-muted">الألوميتال جامبو</div>
+          <div class="fw-bold">جنيه‎1,700.‎00</div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col ">
+      <div class="card h-100 shadow bgCard  overflow-hidden">
+
+        <div class="text-center p-2 ">
+          <img src="../../assets/images/kitchens/tango.png" class="card-img-top w-50 " style="height: 150px;" alt="...">
+        </div>
+        <div class="card-body itemsCard text-center">
+
+          <div class="text-muted">الألوميتال تانجو</div>
+          <div class="fw-bold">جنيه‎1,500.‎00</div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col ">
+      <div class="card h-100 shadow bgCard  overflow-hidden">
+
+        <div class="text-center p-2 ">
+          <img src="../../assets/images/kitchens/akrilak.png" class="card-img-top w-50 " style="height: 150px;"
+            alt="...">
+        </div>
+        <div class="card-body itemsCard text-center">
+
+          <div class="text-muted">الواح اكريليك</div>
+          <div class="fw-bold">جنيه‎1,500.‎00</div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="row row-cols-1 row-cols-md-1 g-4 mt-2">
+    <div class="col ">
+      <div class="card h-100 shadow bgCard  overflow-hidden">
+
+        <div class="text-center p-2 ">
+          <img src="../../assets/images/kitchens/klading.png" class="card-img-top w-50 " style="height: 250px;"
+            alt="...">
+        </div>
+        <div class="card-body itemsCard text-center">
+
+          <div class="text-muted">الواح كلادينج</div>
+          <div class="fw-bold">جنيه‎1,300.‎00</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- footer -->
+<app-footer></app-footer>

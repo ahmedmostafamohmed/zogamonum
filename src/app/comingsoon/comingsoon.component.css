@@ -1,0 +1,32 @@
+.comingSoon {
+    height: 100vh;
+    background-image: url("../../assets/images/wssBG.jpg");
+    background-size: cover;
+    /* يجعل الصورة تغطي الشاشة بالكامل */
+    background-position: center;
+    /* يضمن أن الصورة تكون في المنتصف */
+    background-repeat: no-repeat;
+    /* يمنع تكرار الصورة */
+}
+
+.title {
+    /* color: rgb(255, 255, 255);
+    color: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(217, 217, 232, 1) 53%, rgba(0, 212, 255, 1) 100%); */
+
+    background: -webkit-linear-gradient(#35b1d0, #eee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.layer p {
+    font-size: 24px;
+    background: -webkit-linear-gradient(#b5b7b7, #eee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+
+
+
+

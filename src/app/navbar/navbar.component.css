@@ -1,0 +1,224 @@
+
+nav {
+  position: relative; /* لازم عشان الـ z-index يشتغل */
+  z-index: 9999999;      /* رقم كبير عشان يظهر فوق باقي العناصر */
+}
+/* -------------------------------head-section----------------------------- */
+.head-bg {
+    background-image: url('../../assets/images/ZagBG1.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+
+.navbar-toggler {
+    background-color: #bd9b5f;
+}
+
+.animation-text1 h2::after {
+    content: "";
+    animation: animationText 10s infinite;
+    margin: 0px;
+    padding: 0px;
+    font-size: 100px;
+    font-family: "Roboto Slab";
+    font-weight: bold;
+    color: #6c5512 !important;
+    /* background: -webkit-linear-gradient(#298399, #373737); */
+    background: -webkit-linear-gradient(#f7edcb, #6b530c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@keyframes animationText {
+    0% {
+        content: "Z|";
+    }
+
+    5% {
+        content: "ZO|";
+    }
+
+    10% {
+        content: "ZOG|";
+    }
+
+    15% {
+        content: "ZOGA|";
+    }
+
+    20% {
+        content: "ZOGAM|";
+    }
+
+    25% {
+
+        content: "ZOGAMO|";
+    }
+
+    30% {
+        content: "ZOGAMON|";
+    }
+
+    35% {
+        content: "ZOGAMONU|";
+    }
+
+    40% {
+        content: "ZOGAMONUM|";
+    }
+
+    /* ---------------------- */
+    45% {
+        content: "ZOGAMONUM|";
+    }
+
+    50% {
+        content: "ZOGAMONU|";
+    }
+
+    55% {
+
+        content: "ZOGAMON|";
+    }
+
+    60% {
+
+        content: "ZOGAMO|";
+    }
+
+    65% {
+        content: "ZOGAM|";
+
+    }
+
+    70% {
+        content: "ZOGA|";
+    }
+
+    80% {
+        content: "ZOG|";
+    }
+
+    90% {
+        content: "ZO|";
+    }
+
+    100% {
+        content: "Z|";
+    }
+
+
+}
+
+/* .head-bg {
+    background-image: url("../../assets/images/logo.png");
+    background-position: center center;
+    background-size: contain;
+    height: 100vh;
+    width: 100%;
+} */
+
+/* .bg-layer {
+    background-color: rgba(0, 0, 0, 0.5);
+} */
+
+
+.text-link {
+    color: rgb(219, 213, 213);
+    position: relative;
+}
+
+.nav-item-a {
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+
+.logo {
+    width: 170px;
+}
+
+.nav-link {
+    color: #6c5512 !important;
+    /* background: -webkit-linear-gradient(#298399, #373737); */
+    background: -webkit-linear-gradient(#f7edcb, #6b530c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    font-weight: bold;
+    font-size: large;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    opacity: 0;
+    width: 0%;
+    height: 2px;
+    color: white;
+    background-color: #ffffff;
+    transition: all 0.5s;
+}
+
+.nav-item:hover .nav-link::after,
+.nav-link:hover {
+    color: #bebdbd;
+    opacity: 1;
+    width: 100%;
+    animation: borderItems;
+}
+
+
+.dropdown-menu {
+    background-color: #bd9b5f;
+    color: white;
+    z-index: 9999;
+}
+
+
+
+
+
+/* ********************Dropdown Style***************************** */
+
+@media (min-width: 992px) {
+    .navbar .dropdown:hover .dropdown-menu {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .custom-dropdown {
+        display: block;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all 0.6s ease;
+        pointer-events: none;
+    }
+
+
+    .navbar .dropdown:hover .custom-dropdown {
+        pointer-events: auto;
+    }
+
+
+
+}
+
+@media (max-width: 768px) {
+
+    .animation-text1 h2::after {
+        font-size: 40px;
+    }
+}
+

@@ -1,0 +1,40 @@
+.titleSection {
+    width: 100%;
+    height: 50vh;
+    background-image: url("../../assets/images/mirrors/m19.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.layer {
+    position: absolute;
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.334);
+}
+
+.layer span {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* ***************************************** MirriorCard ********************************************* */
+.MirriorCard img,
+.MirriorCard i {
+    transition: all 1s;
+}
+.MirriorCard:hover img,
+.MirriorCard:hover i {
+    scale: 1.5;
+    cursor: pointer;
+}
+.MirriorCard img{
+    overflow: hidden;
+}
